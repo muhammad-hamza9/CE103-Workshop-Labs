@@ -369,3 +369,4 @@ class ElectricityManager(tk.Tk):
 if __name__ == "__main__":
     app = ElectricityManager()
     app.mainloop()
+# Updated for CE-103 Lab 13
